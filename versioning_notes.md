@@ -21,3 +21,7 @@
 
 :serve para registrar oficialmente as mudanças que você adicionou
  com git add no histórico do repositório.
+
+-git log
+: para confirmar que seus commits foram registrados corretamente 
+  e para navegar no histórico do projeto.
