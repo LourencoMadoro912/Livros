@@ -16,3 +16,8 @@
 :  mostra o estado atual do seu repositório Git. Ele é usado 
    para verificar o que está acontecendo antes de fazer commits
    ou pushes.
+
+-git commit -m" a mensagem"
+
+:serve para registrar oficialmente as mudanças que você adicionou
+ com git add no histórico do repositório.
