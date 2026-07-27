@@ -11,3 +11,8 @@
 : serve para preparar todos os arquivos modificados ou novos 
   do diretório atual para o próximo commit
 
+-git status
+
+:  mostra o estado atual do seu repositório Git. Ele é usado 
+   para verificar o que está acontecendo antes de fazer commits
+   ou pushes.
