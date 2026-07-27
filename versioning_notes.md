@@ -1,1 +1,4 @@
 # versioning notes 
+
+-git init
+:
