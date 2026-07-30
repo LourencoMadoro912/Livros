@@ -21,7 +21,7 @@ nomes.stream()
 
 
 2. Transformar elementos (map)
-java
+<------------------------------------------------------------------------------------->
 List<String> nomes = List.of("Ana", "Carlos");
 
 List<String> maiusculos = nomes.stream()
@@ -29,22 +29,35 @@ List<String> maiusculos = nomes.stream()
                                .collect(Collectors.toList());
 
 System.out.println(maiusculos); // [ANA, CARLOS]
+<------------------------------------------------------------------------------------->
+
+
+
+
 3. Reduzir valores
-java
+<------------------------------------------------------------------------------------->
 List<Integer> numeros = List.of(1, 2, 3, 4, 5);
 
 int soma = numeros.stream()
                   .reduce(0, (a, b) -> a + b); // lambda: soma acumulada
 
 System.out.println(soma); // 15
+<------------------------------------------------------------------------------------->
+
+
+
+
 4. Ordenar com Comparator
-java
+<------------------------------------------------------------------------------------->
 List<String> nomes = new ArrayList<>(List.of("Carlos", "Ana", "Beatriz"));
 
 nomes.stream()
      .sorted((a, b) -> a.compareTo(b)) // lambda: comparação
      .forEach(System.out::println);
-📊 Resumindo
+<------------------------------------------------------------------------------------>
+
+
+Resumindo
 filter → usa lambda para decidir quem entra.
 
 map → usa lambda para transformar cada elemento.
