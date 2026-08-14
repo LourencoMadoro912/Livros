@@ -14,3 +14,7 @@ preventing tampering. Expiration ensures-> Adulteracao, Garante
         tampering. Expiration ensures tokens 
         aren’t valid forever.
 
+exchange -> trocar
+     ex:Services exchange verified identity
+        without sharing databases 
+
