@@ -8,3 +8,9 @@ Falls under → Se enquadra em / Está dentro de / Pertence a
 Split between → Divididos / separados entre.
     ex:You have .md files split between
        branch master and branch main
+
+preventing tampering. Expiration ensures-> Adulteracao, Garante
+    ex: Security: Tokens are signed, preventing
+        tampering. Expiration ensures tokens 
+        aren’t valid forever.
+
